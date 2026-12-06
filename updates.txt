@@ -1,0 +1,10 @@
+0.2.0 — 2026-11-26
+- Tournament scoring updates, dated history, entry notices, and mobile push navigation.
+- Expiring tournament messages with permanent per-message dismissal.
+- Filterable administrator logs and separate web/mobile online presence.
+- PDF and JPG tournament reports for download and native sharing.
+- Public privacy policies, tutorial navigation, device-aware themes, and RTL support.
+- Per-user release acknowledgements that reset when either application version increases.
+
+0.1.0
+- Initial Offside applications with tournament predictions, rankings, profiles, and OS credits.

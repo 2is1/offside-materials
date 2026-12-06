@@ -1,0 +1,367 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "schema": "offside_task7_19ee1f74dfcf4408a864619a0f47c6cb",
+  "pid": 13120,
+  "accounts": {
+    "owner": {
+      "token": "CzZDAdrxxERG_gUZMbJXp4gBMx3uE9US9sIdT3un9Ig",
+      "expiresAt": "2027-01-05T15:43:27.889Z",
+      "user": {
+        "email": "owner@example.test",
+        "role": "USER",
+        "code": "4d9947db-890d-4f45-8c34-f5c478c6e841",
+        "username": "owner",
+        "alias": "مدیر جام",
+        "avatar": "football",
+        "referralCode": "OFF-4872d2e8-6a7b-4b76-bfdf-dc87157bd716",
+        "referredByCode": null,
+        "credits": 0,
+        "isSuperAdmin": false,
+        "preferredThemeCode": null,
+        "createdAt": "2026-12-06T15:43:27.868Z",
+        "updatedAt": "2026-12-06T15:43:27.868Z"
+      }
+    },
+    "player": {
+      "token": "2Nl3BiCW1aHz0ii8XVEFz2H_2GsHv0fExGjFPZ--93Y",
+      "expiresAt": "2027-01-05T15:43:28.271Z",
+      "user": {
+        "email": "player@example.test",
+        "role": "USER",
+        "code": "1341cd70-a2f4-47e1-a677-5b6cda7eb625",
+        "username": "player",
+        "alias": "player",
+        "avatar": "football",
+        "referralCode": "OFF-0a0e3d0f-121e-437e-a900-dcf56261824a",
+        "referredByCode": null,
+        "credits": 0,
+        "isSuperAdmin": false,
+        "preferredThemeCode": null,
+        "createdAt": "2026-12-06T15:43:28.267Z",
+        "updatedAt": "2026-12-06T15:43:28.267Z"
+      }
+    },
+    "admin": {
+      "token": "4WAc9MEGXKcXbHa8iG7CvDNId4wQ7pNT8aEbYfICSUs",
+      "expiresAt": "2027-01-05T15:43:28.635Z",
+      "user": {
+        "email": "admin@example.test",
+        "role": "USER",
+        "code": "ca8b878a-27d8-4dd8-b186-0d00629de5f6",
+        "username": "admin",
+        "alias": "admin",
+        "avatar": "football",
+        "referralCode": "OFF-37a057cb-aebc-4b05-aa03-b7a392209ddf",
+        "referredByCode": null,
+        "credits": 0,
+        "isSuperAdmin": false,
+        "preferredThemeCode": null,
+        "createdAt": "2026-12-06T15:43:28.630Z",
+        "updatedAt": "2026-12-06T15:43:28.630Z"
+      }
+    },
+    "super": {
+      "token": "Dvb9BU_zQSptuaNh461GhtjI7eUgQ3-WCOLWTj46AkI",
+      "expiresAt": "2027-01-05T15:43:28.973Z",
+      "user": {
+        "email": "super@example.test",
+        "role": "USER",
+        "code": "55ff26c7-a524-475c-af85-85d5991b5418",
+        "username": "super",
+        "alias": "super",
+        "avatar": "football",
+        "referralCode": "OFF-f9922922-52cf-4997-80b4-27998075434f",
+        "referredByCode": null,
+        "credits": 0,
+        "isSuperAdmin": false,
+        "preferredThemeCode": null,
+        "createdAt": "2026-12-06T15:43:28.969Z",
+        "updatedAt": "2026-12-06T15:43:28.969Z"
+      }
+    },
+    "outsider": {
+      "token": "eHmZOIIjM4VyPAEP0F5TI3Uo9lp1sTYqnXU7nffG4YY",
+      "expiresAt": "2027-01-05T15:43:29.383Z",
+      "user": {
+        "email": "outsider@example.test",
+        "role": "USER",
+        "code": "8f89ab6d-ff57-4643-a16b-27c7811640cd",
+        "username": "outsider",
+        "alias": "outsider",
+        "avatar": "football",
+        "referralCode": "OFF-7d3f0047-9835-4714-959a-8c1570002074",
+        "referredByCode": null,
+        "credits": 0,
+        "isSuperAdmin": false,
+        "preferredThemeCode": null,
+        "createdAt": "2026-12-06T15:43:29.378Z",
+        "updatedAt": "2026-12-06T15:43:29.378Z"
+      }
+    }
+  },
+  "password": "OffsideTest123!",
+  "tournament": {
+    "type": "CUSTOM",
+    "status": "Upcoming",
+    "structure": {
+      "teams": [
+        {
+          "key": "red",
+          "name": "پرسپولیس",
+          "shortName": "RED"
+        },
+        {
+          "key": "blue",
+          "name": "استقلال",
+          "shortName": "BLU"
+        }
+      ],
+      "rounds": [
+        {
+          "key": "final",
+          "name": "Final",
+          "type": "Knockout",
+          "order": 1,
+          "startsAt": "2027-01-05T15:43:29.396Z",
+          "deadlineAt": "2027-01-05T15:43:29.396Z"
+        }
+      ],
+      "matches": [
+        {
+          "key": "match",
+          "roundKey": "final",
+          "startsAt": "2027-01-05T15:43:29.396Z",
+          "awayTeamKey": "blue",
+          "homeTeamKey": "red"
+        }
+      ],
+      "identities": {
+        "teams": {
+          "red": "2f3e1745-80e3-4df4-8d43-e7c5c6a726de",
+          "blue": "1f347434-c295-419e-a6e1-a5938c83ef83"
+        },
+        "rounds": {
+          "final": "d9e47979-85b1-4759-b80e-24c68ef17a1e"
+        },
+        "matches": {
+          "match": "4cd74534-7932-4097-af0e-26afbb3213b7"
+        }
+      }
+    },
+    "createdByUserCode": "4d9947db-890d-4f45-8c34-f5c478c6e841",
+    "scoringMode": "Tournament",
+    "code": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+    "name": "جام آزمایشی",
+    "knownTournamentKey": null,
+    "timezone": "Asia/Tehran",
+    "startsAt": "2027-01-05T15:43:29.396Z",
+    "inviteCode": "a0372f61-f93e-449b-8394-ce522e2e85e4",
+    "supremeAdminUserCode": "4d9947db-890d-4f45-8c34-f5c478c6e841",
+    "createdAt": "2026-12-06T15:43:29.446Z",
+    "updatedAt": "2026-12-06T15:43:29.446Z",
+    "users": [
+      {
+        "isSelected": true,
+        "selectedByUserCode": "ca8b878a-27d8-4dd8-b186-0d00629de5f6",
+        "code": "fd9698bc-a787-4e77-856a-f53e549925e2",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "userCode": "ca8b878a-27d8-4dd8-b186-0d00629de5f6",
+        "alias": "admin",
+        "realName": "Admin",
+        "avatar": "football",
+        "role": "Admin",
+        "points": 0,
+        "selectedAt": "2026-12-06T15:43:29.585Z",
+        "leftAt": null,
+        "createdAt": "2026-12-06T15:43:29.555Z",
+        "updatedAt": "2026-12-06T15:43:29.618Z"
+      },
+      {
+        "isSelected": false,
+        "selectedByUserCode": null,
+        "code": "2dfdd31b-a2ab-42c4-8a19-cfc9bb3dedd6",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "userCode": null,
+        "alias": "Player",
+        "realName": "بازیکن",
+        "avatar": "football",
+        "role": "Predictor",
+        "points": 0,
+        "selectedAt": null,
+        "leftAt": null,
+        "createdAt": "2026-12-06T15:43:29.513Z",
+        "updatedAt": "2026-12-06T15:43:29.513Z"
+      },
+      {
+        "isSelected": false,
+        "selectedByUserCode": null,
+        "code": "8708304c-24e6-4dc6-b48e-999a4b2b5c57",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "userCode": null,
+        "alias": "Spare",
+        "realName": "Spare",
+        "avatar": "football",
+        "role": "Predictor",
+        "points": 0,
+        "selectedAt": null,
+        "leftAt": null,
+        "createdAt": "2026-12-06T15:43:29.536Z",
+        "updatedAt": "2026-12-06T15:43:29.536Z"
+      },
+      {
+        "isSelected": true,
+        "selectedByUserCode": "4d9947db-890d-4f45-8c34-f5c478c6e841",
+        "code": "103222a8-dc79-4d3c-a4d8-a8d99dad7c0f",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "userCode": "4d9947db-890d-4f45-8c34-f5c478c6e841",
+        "alias": "مدیر جام",
+        "realName": "مدیر جام",
+        "avatar": "football",
+        "role": "SupremeAdmin",
+        "points": 0,
+        "selectedAt": "2026-12-06T15:43:29.418Z",
+        "leftAt": null,
+        "createdAt": "2026-12-06T15:43:29.446Z",
+        "updatedAt": "2026-12-06T15:43:29.446Z"
+      }
+    ],
+    "teams": [
+      {
+        "code": "2f3e1745-80e3-4df4-8d43-e7c5c6a726de",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "name": "پرسپولیس",
+        "shortName": "RED",
+        "groupName": null,
+        "seed": 1,
+        "createdAt": "2026-12-06T15:43:29.446Z",
+        "updatedAt": "2026-12-06T15:43:29.446Z"
+      },
+      {
+        "code": "1f347434-c295-419e-a6e1-a5938c83ef83",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "name": "استقلال",
+        "shortName": "BLU",
+        "groupName": null,
+        "seed": 2,
+        "createdAt": "2026-12-06T15:43:29.446Z",
+        "updatedAt": "2026-12-06T15:43:29.446Z"
+      }
+    ],
+    "rounds": [
+      {
+        "type": "Knockout",
+        "deadlineAt": "2027-01-05T15:43:29.396Z",
+        "code": "d9e47979-85b1-4759-b80e-24c68ef17a1e",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "name": "Final",
+        "sortOrder": 1,
+        "startsAt": "2027-01-05T15:43:29.396Z",
+        "createdAt": "2026-12-06T15:43:29.446Z",
+        "updatedAt": "2026-12-06T15:43:29.446Z"
+      }
+    ],
+    "matches": [
+      {
+        "code": "4cd74534-7932-4097-af0e-26afbb3213b7",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "roundCode": "d9e47979-85b1-4759-b80e-24c68ef17a1e",
+        "homeTeamCode": "2f3e1745-80e3-4df4-8d43-e7c5c6a726de",
+        "awayTeamCode": "1f347434-c295-419e-a6e1-a5938c83ef83",
+        "startsAt": "2027-01-05T15:43:29.396Z",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "Scheduled",
+        "isLocked": false,
+        "createdAt": "2026-12-06T15:43:29.465Z",
+        "updatedAt": "2026-12-06T15:43:29.465Z",
+        "homeTeam": {
+          "code": "2f3e1745-80e3-4df4-8d43-e7c5c6a726de",
+          "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+          "name": "پرسپولیس",
+          "shortName": "RED",
+          "groupName": null,
+          "seed": 1,
+          "createdAt": "2026-12-06T15:43:29.446Z",
+          "updatedAt": "2026-12-06T15:43:29.446Z"
+        },
+        "awayTeam": {
+          "code": "1f347434-c295-419e-a6e1-a5938c83ef83",
+          "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+          "name": "استقلال",
+          "shortName": "BLU",
+          "groupName": null,
+          "seed": 2,
+          "createdAt": "2026-12-06T15:43:29.446Z",
+          "updatedAt": "2026-12-06T15:43:29.446Z"
+        }
+      }
+    ],
+    "scoringRules": [
+      {
+        "roundArrangementPoints": 4,
+        "code": "77adbbc0-0b16-4432-9251-0ecc1d829711",
+        "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+        "roundCode": null,
+        "correctOutcomePoints": 3,
+        "exactScorePoints": 5,
+        "goalDifferencePoints": 2,
+        "advancingTeamPoints": 4,
+        "finalPositionPoints": 8,
+        "topScorerPoints": 5,
+        "bestAssisterPoints": 5,
+        "isDefault": true,
+        "createdAt": "2026-12-06T15:43:29.446Z",
+        "updatedAt": "2026-12-06T15:43:29.446Z"
+      }
+    ],
+    "awards": []
+  },
+  "playerSlot": {
+    "isSelected": false,
+    "selectedByUserCode": null,
+    "code": "2dfdd31b-a2ab-42c4-8a19-cfc9bb3dedd6",
+    "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+    "userCode": null,
+    "alias": "Player",
+    "realName": "بازیکن",
+    "avatar": "football",
+    "role": "Predictor",
+    "points": 0,
+    "selectedAt": null,
+    "leftAt": null,
+    "createdAt": "2026-12-06T15:43:29.513Z",
+    "updatedAt": "2026-12-06T15:43:29.513Z"
+  },
+  "spareSlot": {
+    "isSelected": false,
+    "selectedByUserCode": null,
+    "code": "8708304c-24e6-4dc6-b48e-999a4b2b5c57",
+    "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+    "userCode": null,
+    "alias": "Spare",
+    "realName": "Spare",
+    "avatar": "football",
+    "role": "Predictor",
+    "points": 0,
+    "selectedAt": null,
+    "leftAt": null,
+    "createdAt": "2026-12-06T15:43:29.536Z",
+    "updatedAt": "2026-12-06T15:43:29.536Z"
+  },
+  "adminSlot": {
+    "isSelected": false,
+    "selectedByUserCode": null,
+    "code": "fd9698bc-a787-4e77-856a-f53e549925e2",
+    "tournamentCode": "3f0edd5c-ac5a-4d16-89de-65365cb8b010",
+    "userCode": null,
+    "alias": "Admin",
+    "realName": "Admin",
+    "avatar": "football",
+    "role": "Predictor",
+    "points": 0,
+    "selectedAt": null,
+    "leftAt": null,
+    "createdAt": "2026-12-06T15:43:29.555Z",
+    "updatedAt": "2026-12-06T15:43:29.555Z"
+  }
+}
