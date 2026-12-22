@@ -20,6 +20,8 @@ The API tests require a UTF8 PostgreSQL database and schema creation permission.
 
 The backend must be compiled for UI end-to-end tests. Chrome/Chromium/Edge is also needed for actual PDF/JPG rendering; `EXPORT_CHROMIUM_PATH` selects its executable. See [backend setup](../offside-backend/README.md), [browser test setup](../offside-frontend/tests/e2e/README.md) and [native test setup](../offside-mobile/README.md) for toolchain-specific instructions.
 
+[Frontend tests](../offside-frontend/tests/e2e/README.md)
+
 ## Requirement coverage
 
 | Requirement | Coverage |
