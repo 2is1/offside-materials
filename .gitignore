@@ -1,3 +1,7 @@
 /offside-mobile
 /offside-backend
 /offside-frontend
+
+/.task7-verification
+!/.task7-verification/fixture.json
+/.task5-verification
